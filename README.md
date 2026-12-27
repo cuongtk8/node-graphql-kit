@@ -1,10 +1,10 @@
 # node-graphql-kit
 
-[![Hits-of-Code](https://hitsofcode.com/github/cuongw/node-graphql-kit)](https://hitsofcode.com/view/github/cuongw/node-graphql-kit)
-[![GitHub](https://img.shields.io/github/license/cuongw/node-graphql-kit.svg)](https://github.com/cuongndc9/node-graphql-kit/blob/master/LICENSE.md)
+> **Note:** an old personal project, no longer actively maintained.
+
+[![GitHub](https://img.shields.io/github/license/cuongtk8/node-graphql-kit.svg)](https://github.com/cuongtk8/node-graphql-kit/blob/master/LICENSE.md)
 
 > 🧘🚀 A Node.js kit with GraphQL, Sequelize, PostgreSQL and awesome tools.
-
 
 ## Prepare
 
@@ -18,12 +18,6 @@ $ yarn
 $ yarn start
 ```
 
-🙌 Awesome
-
-## Contributors
-
-[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/0)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/0)[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/1)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/1)[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/2)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/2)[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/3)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/3)[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/4)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/4)[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/5)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/5)[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/6)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/6)[![](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/images/7)](https://sourcerer.io/fame/103cuong/103cuong/node-graphql-kit/links/7)
-
 ## License
 
-MIT © [cuongndc9](https://github.com/cuongndc9)
+MIT © [cuongtk8](https://github.com/cuongtk8)
